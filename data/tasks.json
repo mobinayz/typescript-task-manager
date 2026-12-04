@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "Study TypeScript - Updated",
+    "description": "Learn interfaces and TypeScript basics",
+    "dueDate": "2026-12-10",
+    "isCompleted": true,
+    "createdAt": "2026-12-04T13:00:58.809Z"
+  },
+  {
+    "id": 2,
+    "title": "Practice JavaScript",
+    "description": "Review basic JavaScript concepts",
+    "dueDate": "2026-12-12",
+    "isCompleted": false,
+    "createdAt": "2026-12-04T13:07:28.262Z"
+  },
+  {
+    "id": 3,
+    "title": "Read Documentation",
+    "description": "Read the TypeScript and Express documentation",
+    "dueDate": "2026-12-15",
+    "isCompleted": false,
+    "createdAt": "2026-12-04T13:22:00.704Z"
+  }
+]
